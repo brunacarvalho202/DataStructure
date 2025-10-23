@@ -1,0 +1,12 @@
+C:\Users\carvalhB.SA\source\repos\DataStructure\DataStructure\obj\Debug\net6.0\DataStructure.csproj.AssemblyReference.cache
+C:\Users\carvalhB.SA\source\repos\DataStructure\DataStructure\obj\Debug\net6.0\DataStructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\carvalhB.SA\source\repos\DataStructure\DataStructure\obj\Debug\net6.0\DataStructure.AssemblyInfoInputs.cache
+C:\Users\carvalhB.SA\source\repos\DataStructure\DataStructure\obj\Debug\net6.0\DataStructure.AssemblyInfo.cs
+C:\Users\carvalhB.SA\source\repos\DataStructure\DataStructure\obj\Debug\net6.0\DataStructure.csproj.CoreCompileInputs.cache
+C:\Users\carvalhB.SA\source\repos\DataStructure\DataStructure\bin\Debug\net6.0\DataStructure.deps.json
+C:\Users\carvalhB.SA\source\repos\DataStructure\DataStructure\bin\Debug\net6.0\DataStructure.dll
+C:\Users\carvalhB.SA\source\repos\DataStructure\DataStructure\bin\Debug\net6.0\DataStructure.pdb
+C:\Users\carvalhB.SA\source\repos\DataStructure\DataStructure\obj\Debug\net6.0\DataStructure.dll
+C:\Users\carvalhB.SA\source\repos\DataStructure\DataStructure\obj\Debug\net6.0\refint\DataStructure.dll
+C:\Users\carvalhB.SA\source\repos\DataStructure\DataStructure\obj\Debug\net6.0\DataStructure.pdb
+C:\Users\carvalhB.SA\source\repos\DataStructure\DataStructure\obj\Debug\net6.0\ref\DataStructure.dll
